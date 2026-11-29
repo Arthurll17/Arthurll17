@@ -1,4 +1,5 @@
- <!-- Profile README for Arthurll17 -->
+
+<!-- Profile README for Arthurll17 -->
 
 <div align="center">
 
@@ -76,23 +77,25 @@ Always exploring new technologies and improving my engineering skills.
 
 ---
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:0D1117&height=100&section=footer" />
-
 ## Contact
 
 <div align="center">
 
-<a href="https://www.instagram.com/arthur_leance/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-arthur__leance-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
+<a href="https://www.instagram.com/arthur_leance/">
+  <img src="https://img.shields.io/badge/Instagram-arthur__leance-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 <a href="mailto:limaleancearthur@gmail.com">
-  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
 
-</div>
+<br/><br/>
 
 **Building software. Solving problems. Evolving continuously.**
+
+<br/>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:0D1117&height=100&section=footer" />
+
+</div>
 
 </div>
