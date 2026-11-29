@@ -72,9 +72,10 @@ Always exploring new technologies and improving my engineering skills.
 
 <div align="center">
 
-<img width="100%" src="https://github-act-graph.rodriaum.com/graph?username=Arthurll17" alt="GitHub Contribution Activity" />
+<img width="100%" src="https://github-act-graph.rodriaum.com/graph?username=Arthurll17&bg_color=0D1117&color=58A6FF&line=1F6FEB&point=FFFFFF&area_color=1D4ED8&area=true&hide_border=true" alt="GitHub Contribution Activity" />
 
 </div>
+
 
 
 
