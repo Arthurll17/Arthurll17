@@ -67,11 +67,16 @@ Always exploring new technologies and improving my engineering skills.
 
 ---
 
+
+---
+
 ## Contribution Activity
 
 <div align="center">
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arthurll17&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arthurll17&theme=github-compact&hide_border=true&area=true" width="100%" alt="Contribution Activity Graph" />
+
+</div>
 
 </div>
 
