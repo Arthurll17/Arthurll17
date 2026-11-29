@@ -87,6 +87,9 @@ Always exploring new technologies and improving my engineering skills.
 <a href="https://www.instagram.com/arthur_leance/" target="_blank">
   <img src="https://img.shields.io/badge/Instagram-arthur__leance-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
+<a href="mailto:limaleancearthur@gmail.com">
+  <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
 
 </div>
 
