@@ -68,8 +68,6 @@ Always exploring new technologies and improving my engineering skills.
 ---
 
 
----
-
 ## Contribution Activity
 
 <div align="center">
@@ -78,7 +76,6 @@ Always exploring new technologies and improving my engineering skills.
 
 </div>
 
-</div>
 
 ---
 
