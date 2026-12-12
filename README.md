@@ -46,7 +46,7 @@ Always exploring new technologies and improving my engineering skills.
 | Project | Description |
 |---|---|
 | **Vallio** | Price comparison platform for online marketplaces. |
-| **Encaixa** | Platform focused on matching professional profiles with job opportunities. |
+| **FitHire** | Platform focused on matching professional profiles with job opportunities. |
 | **Portfolio** | Personal portfolio and development projects. |
 
 ---
