@@ -1,4 +1,4 @@
-img src="header.svg" alt="Arthur Leance — Software Developer" width="100%"/>
+<img src="header.svg" alt="Arthur Leance — Software Developer" width="100%"/>
 
 <br/>
 
