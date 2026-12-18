@@ -1,103 +1,91 @@
-
-<!-- Profile README for Arthurll17 -->
-
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:102A43,100:1D4ED8&height=190&section=header&text=Arthur%20Leance&fontSize=45&fontColor=FFFFFF&fontAlignY=38&desc=Software%20Developer&descAlignY=58&descSize=17&animation=fadeIn" />
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3500&pause=1000&color=58A6FF&center=true&vCenter=true&width=550&lines=Software+Developer;Building+web+applications;JavaScript+%7C+TypeScript+%7C+React+%7C+Next.js" />
+<img src="assets/header.svg" alt="Arthur Leance — Software Developer" width="100%"/>
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## About
+<img src="assets/about.svg" height="30" alt="About"/>
 
-Software Developer focused on building web applications and digital solutions.
+<table>
+<tr>
+<td width="230" align="center" valign="top">
+  <img src="assets/avatar.svg" width="200" alt="Arthur Leance"/>
+</td>
+<td valign="top">
+
+Software Developer focused on building **web applications** and **digital solutions**.
 
 I work with modern development technologies, emphasizing maintainable code, application performance and practical problem-solving.
 
 Always exploring new technologies and improving my engineering skills.
 
----
+📍 Leme, SP — Brazil &nbsp;·&nbsp; 💬 he/him
 
-## Technologies & Tools
+</td>
+</tr>
+</table>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<img src="assets/stack.svg" height="30" alt="Stack"/>
 
 <div align="center">
 
-### Languages
+**Languages**
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,cs" />
+<img src="https://skillicons.dev/icons?i=js,ts,python,cs&perline=4" alt="JavaScript, TypeScript, Python, C#"/>
 
-### Frontend Development
+**Frontend**
 
-<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&perline=6" alt="React, Next.js, HTML, CSS, Tailwind, Bootstrap"/>
 
-### Tools & Environment
+**Tools & Environment**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,windows" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,windows&perline=6" alt="Git, GitHub, VS Code, Docker, Figma, Windows"/>
 
 </div>
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## Featured Projects
+<img src="assets/projects.svg" height="30" alt="Projects"/>
 
 | Project | Description |
 |---|---|
-| **Vallio** | Price comparison platform for online marketplaces. |
+| **Valio** | Price comparison platform for online marketplaces. |
 | **FitHire** | Platform focused on matching professional profiles with job opportunities. |
 | **Portfolio** | Personal portfolio and development projects. |
 
----
+<img src="assets/divider.svg" width="100%" alt=""/>
 
-## GitHub Analytics
+<img src="assets/analytics.svg" height="30" alt="Analytics"/>
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Arthurll17&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Arthurll17&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d111700" alt="GitHub stats"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arthurll17&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d111700" alt="Top languages"/>
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arthurll17&layout=compact&theme=github_dark&hide_border=true" />
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Arthurll17&theme=tokyonight&hide_border=true&background=0d111700" alt="Streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arthurll17&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution graph" width="100%"/>
+
+</div>
+
+<img src="assets/divider.svg" width="100%" alt=""/>
+
+<img src="assets/contact.svg" height="30" alt="Contact"/>
+
+<div align="center">
+
+[![Instagram](https://img.shields.io/badge/INSTAGRAM-@arthur__leance-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/arthur_leance)
+[![Email](https://img.shields.io/badge/EMAIL-CONTACT_ME-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:limaleancearthur@gmail.com)
 
 <br/>
 
-<img width="75%" src="https://streak-stats.demolab.com?user=Arthurll17&theme=github-dark-blue&hide_border=true" />
+*Building software. Solving problems. Evolving continuously.*
+
+<img src="assets/divider.svg" width="100%" alt=""/>
 
 </div>
 
----
-
-
-## Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-act-graph.rodriaum.com/graph?username=Arthurll17&bg_color=0D1117&color=58A6FF&title_color=58A6FF&line=1F6FEB&point=FFFFFF&area_color=1D4ED8&area=true&hide_border=true" alt="GitHub Contribution Activity" />
-
-</div>
-
-
----
-
-## Contact
-
-<div align="center">
-
-<a href="https://www.instagram.com/arthur_leance/">
-  <img src="https://img.shields.io/badge/Instagram-arthur__leance-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-</a>
-<a href="mailto:limaleancearthur@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a>
-
-<br/><br/>
-
-**Building software. Solving problems. Evolving continuously.**
-
-<br/>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1D4ED8,100:0D1117&height=100&section=footer" />
-
-</div>
-
-</div>
