@@ -93,17 +93,7 @@ Always exploring new technologies and improving my engineering skills.
 <br/><br/>
 
 <b>Contribution Activity</b>
-
-<br/><br/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arthurll17/Arthurll17/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arthurll17/Arthurll17/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution graph" src="https://raw.githubusercontent.com/Arthurll17/Arthurll17/output/github-contribution-grid-snake-dark.svg" width="100%">
-</picture>
-
-</div>
-
+<img src="https://raw.githubusercontent.com/Arthurll17/Arthurll17/output/snake-blue.svg" width="100%" alt="Contribution graph"/>
 <br/>
 <img src="divider.svg" width="100%" alt=""/>
 <br/>
