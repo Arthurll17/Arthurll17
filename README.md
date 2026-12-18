@@ -1,16 +1,12 @@
-<div align="center">
+img src="header.svg" alt="Arthur Leance — Software Developer" width="100%"/>
 
-<img src="header.svg" alt="Arthur Leance — Software Developer" width="100%"/>
+<br/>
 
-</div>
-
-<img src="divider.svg" width="100%" alt=""/>
-
-<img src="about.svg" height="30" alt="About"/>
+## About
 
 <table>
 <tr>
-<td width="230" align="center" valign="top">
+<td width="220" align="center" valign="top">
   <img src="avatar.svg" width="200" alt="Arthur Leance"/>
 </td>
 <td valign="top">
@@ -21,7 +17,7 @@ I work with modern development technologies, emphasizing maintainable code, appl
 
 Always exploring new technologies and improving my engineering skills.
 
-📍 Leme, SP — Brazil &nbsp;·&nbsp; 💬 he/him
+📍 Leme, SP — Brazil
 
 </td>
 </tr>
@@ -29,27 +25,24 @@ Always exploring new technologies and improving my engineering skills.
 
 <img src="divider.svg" width="100%" alt=""/>
 
-<img src="stack.svg" height="30" alt="Stack"/>
+## Technologies & Tools
 
 <div align="center">
 
-**Languages**
-
+**Languages**<br/>
 <img src="https://skillicons.dev/icons?i=js,ts,python,cs&perline=4" alt="JavaScript, TypeScript, Python, C#"/>
 
-**Frontend**
-
+**Frontend**<br/>
 <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,bootstrap&perline=6" alt="React, Next.js, HTML, CSS, Tailwind, Bootstrap"/>
 
-**Tools & Environment**
-
+**Tools & Environment**<br/>
 <img src="https://skillicons.dev/icons?i=git,github,vscode,docker,figma,windows&perline=6" alt="Git, GitHub, VS Code, Docker, Figma, Windows"/>
 
 </div>
 
 <img src="divider.svg" width="100%" alt=""/>
 
-<img src="projects.svg" height="30" alt="Projects"/>
+## Featured Projects
 
 | Project | Description |
 |---|---|
@@ -59,22 +52,28 @@ Always exploring new technologies and improving my engineering skills.
 
 <img src="divider.svg" width="100%" alt=""/>
 
-<img src="analytics.svg" height="30" alt="Analytics"/>
+## GitHub Analytics
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Arthurll17&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d111700" alt="GitHub stats"/>
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d111700" alt="Top languages"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Arthurll17&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arthurll17&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Arthurll17&theme=tokyonight&hide_border=true&background=0d111700" alt="Streak"/>
+<br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Arthurll17&theme=tokyo-night&hide_border=true&bg_color=0d1117&area=true" alt="Contribution graph" width="100%"/>
+**Contribution Activity**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Arthurll17/Arthurll17/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Arthurll17/Arthurll17/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution graph" src="https://raw.githubusercontent.com/Arthurll17/Arthurll17/output/github-contribution-grid-snake-dark.svg" width="100%">
+</picture>
 
 </div>
 
 <img src="divider.svg" width="100%" alt=""/>
 
-<img src="contact.svg" height="30" alt="Contact"/>
+## Contact
 
 <div align="center">
 
@@ -84,7 +83,5 @@ Always exploring new technologies and improving my engineering skills.
 <br/>
 
 *Building software. Solving problems. Evolving continuously.*
-
-<img src="divider.svg" width="100%" alt=""/>
 
 </div>
